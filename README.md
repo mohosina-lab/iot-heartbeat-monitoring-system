@@ -2,7 +2,6 @@
   <img src="images/banner.png" alt="IoT-Based Heartbeat Monitoring System Banner" width="100%">
 </p>
 
-A real-time Internet of Things (IoT) healthcare application...
 A real-time Internet of Things (IoT) healthcare application that measures heart rate using a Pulse Sensor and NodeMCU ESP8266, and wirelessly transmits the data to the ThingSpeak cloud platform for remote monitoring and visualization.
 
 ---
@@ -86,6 +85,58 @@ Real-time Dashboard
 | VCC | 3.3V |
 | GND | GND |
 | Signal | A0 |
+
+---
+
+## 📌 Project Status
+
+> **Status:** Completed as part of the Wireless Measurement Project course at the University of Oulu.
+
+This repository documents the completed course project. While the core functionality has been implemented and tested, several enhancements are identified in the **Future Improvements** section.
+
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Arduino IDE
+- ESP8266 Board Package
+- PulseSensor Playground Library
+- ThingSpeak Account
+- NodeMCU ESP8266
+- Pulse Sensor
+
+### Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/mohosina-lab/iot-heartbeat-monitoring-system.git
+```
+
+2. Open `src/heartbeat_monitor.ino` in Arduino IDE.
+
+3. Install the required libraries:
+   - ESP8266WiFi
+   - ThingSpeak
+   - PulseSensor Playground
+
+4. Update the following credentials in the code:
+
+```cpp
+const char* ssid = "YOUR_WIFI_NAME";
+const char* password = "YOUR_WIFI_PASSWORD";
+unsigned long myChannelNumber = YOUR_CHANNEL_ID;
+const char myWriteAPIKey[] = "YOUR_API_KEY";
+```
+
+5. Upload the sketch to the NodeMCU ESP8266.
+
+6. Open the Serial Monitor (115200 baud).
+
+7. Place your finger on the Pulse Sensor.
+
+8. View the real-time heart rate data on your ThingSpeak dashboard.
 
 ---
 
