@@ -1,4 +1,3 @@
-# ❤️ IoT-Based Heartbeat Monitoring System
 <p align="center">
   <img src="images/banner.png" alt="IoT-Based Heartbeat Monitoring System Banner" width="100%">
 </p>
