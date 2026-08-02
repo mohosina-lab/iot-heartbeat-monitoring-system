@@ -2,8 +2,6 @@
   <img src="images/banner.png" alt="IoT-Based Heartbeat Monitoring System Banner" width="100%">
 </p>
 
-# ❤️ IoT-Based Heartbeat Monitoring System
-
 A real-time Internet of Things (IoT) healthcare application...
 A real-time Internet of Things (IoT) healthcare application that measures heart rate using a Pulse Sensor and NodeMCU ESP8266, and wirelessly transmits the data to the ThingSpeak cloud platform for remote monitoring and visualization.
 
