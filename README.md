@@ -2,10 +2,6 @@
 
 A real-time Internet of Things (IoT) healthcare application that measures heart rate using a Pulse Sensor and NodeMCU ESP8266, and wirelessly transmits the data to the ThingSpeak cloud platform for remote monitoring and visualization.
 
-<p align="center">
-  <img src="images/block_diagram.jpeg" alt="System Architecture" width="700">
-</p>
-
 ---
 
 ## 📖 Project Overview
